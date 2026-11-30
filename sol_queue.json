@@ -1,36 +1,36 @@
 {
-  "generado": "2026-11-29",
+  "generado": "2026-11-30",
   "total": 3,
   "videos": [
     {
-      "fecha": "2026-11-29",
-      "nicho": "LUJO_LIFESTYLE",
-      "carpeta": "09_LUJO_LIFESTYLE",
-      "tema": "lujo y estilo de vida premium",
-      "script": "Cómo viven los 3 jóvenes más ricos del mundo antes de los 35 años.",
+      "fecha": "2026-11-30",
+      "nicho": "PSICOLOGIA_MENTE",
+      "carpeta": "02_PSICOLOGIA_MENTE",
+      "tema": "psicología y hacks mentales",
+      "script": "Cada vez que evitas una tarea tu cerebro genera 7x más ansiedad. El truco para romperlo.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261129_00"
+      "ts": "20261130_00"
     },
     {
-      "fecha": "2026-11-29",
-      "nicho": "EDUCACION_GLOBAL",
-      "carpeta": "10_EDUCACION_GLOBAL",
-      "tema": "educación y datos curiosos",
-      "script": "Aprende inglés en 15 días con este método. Sin apps, sin clases, sin dinero.",
+      "fecha": "2026-11-30",
+      "nicho": "IA_TECNOLOGIA",
+      "carpeta": "03_IA_TECNOLOGIA",
+      "tema": "inteligencia artificial y tecnología",
+      "script": "Los 3 prompts que uso cada día para que la IA trabaje mientras duermo.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261129_01"
+      "ts": "20261130_01"
     },
     {
-      "fecha": "2026-11-29",
-      "nicho": "FINANZAS_INVERSIONES",
-      "carpeta": "01_FINANZAS_INVERSIONES",
-      "tema": "finanzas e inversiones",
-      "script": "El error que comete el 73% de la gente: gastar antes de ahorrar. La regla del 7%.",
+      "fecha": "2026-11-30",
+      "nicho": "HISTORIA_CRIMEN",
+      "carpeta": "04_HISTORIA_CRIMEN",
+      "tema": "historia oscura y crimen real",
+      "script": "En 2025, 3 personas desaparecieron en Perú. Lo que encontraron fue perturbador.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261129_02"
+      "ts": "20261130_02"
     }
   ]
 }
