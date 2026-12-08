@@ -1,36 +1,36 @@
 {
-  "generado": "2026-12-07",
+  "generado": "2026-12-08",
   "total": 3,
   "videos": [
     {
-      "fecha": "2026-12-07",
-      "nicho": "EDUCACION_GLOBAL",
-      "carpeta": "10_EDUCACION_GLOBAL",
-      "tema": "educación y datos curiosos",
-      "script": "Un dato sobre Canadá que nadie te enseñó en el colegio pero que lo explica todo.",
+      "fecha": "2026-12-08",
+      "nicho": "IA_TECNOLOGIA",
+      "carpeta": "03_IA_TECNOLOGIA",
+      "tema": "inteligencia artificial y tecnología",
+      "script": "Los 10 prompts que uso cada día para que la IA trabaje mientras duermo.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261207_00"
+      "ts": "20261208_00"
     },
     {
-      "fecha": "2026-12-07",
-      "nicho": "FINANZAS_INVERSIONES",
-      "carpeta": "01_FINANZAS_INVERSIONES",
-      "tema": "finanzas e inversiones",
-      "script": "El error que comete el 91% de la gente: gastar antes de ahorrar. La regla del 6%.",
+      "fecha": "2026-12-08",
+      "nicho": "HISTORIA_CRIMEN",
+      "carpeta": "04_HISTORIA_CRIMEN",
+      "tema": "historia oscura y crimen real",
+      "script": "En 2026, 3 personas desaparecieron en los Alpes. Lo que encontraron fue perturbador.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261207_01"
+      "ts": "20261208_01"
     },
     {
-      "fecha": "2026-12-07",
-      "nicho": "PSICOLOGIA_MENTE",
-      "carpeta": "02_PSICOLOGIA_MENTE",
-      "tema": "psicología y hacks mentales",
-      "script": "Cada vez que evitas una tarea tu cerebro genera 7x más ansiedad. El truco para romperlo.",
+      "fecha": "2026-12-08",
+      "nicho": "MOTIVACION_ESTOICISMO",
+      "carpeta": "05_MOTIVACION_ESTOICISMO",
+      "tema": "motivación y estoicismo",
+      "script": "La disciplina supera al talento. Siempre. Los 6 hábitos que lo demuestran.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261207_02"
+      "ts": "20261208_02"
     }
   ]
 }
