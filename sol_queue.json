@@ -1,36 +1,36 @@
 {
-  "generado": "2026-12-08",
+  "generado": "2026-12-09",
   "total": 3,
   "videos": [
     {
-      "fecha": "2026-12-08",
-      "nicho": "IA_TECNOLOGIA",
-      "carpeta": "03_IA_TECNOLOGIA",
-      "tema": "inteligencia artificial y tecnología",
-      "script": "Los 10 prompts que uso cada día para que la IA trabaje mientras duermo.",
+      "fecha": "2026-12-09",
+      "nicho": "QUE_PASARIA_SI",
+      "carpeta": "06_QUE_PASARIA_SI",
+      "tema": "escenarios hipotéticos de ciencia",
+      "script": "Si no necesitaras dormir tendrías 2920 horas extra al año. Pero habría un problema.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261208_00"
+      "ts": "20261209_00"
     },
     {
-      "fecha": "2026-12-08",
-      "nicho": "HISTORIA_CRIMEN",
-      "carpeta": "04_HISTORIA_CRIMEN",
-      "tema": "historia oscura y crimen real",
-      "script": "En 2026, 3 personas desaparecieron en los Alpes. Lo que encontraron fue perturbador.",
+      "fecha": "2026-12-09",
+      "nicho": "INMOBILIARIO_NEGOCIOS",
+      "carpeta": "07_INMOBILIARIO_NEGOCIOS",
+      "tema": "inmobiliario y negocios",
+      "script": "Con 50€ puedes invertir en inmobiliario sin comprar ningún piso. Así funciona.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261208_01"
+      "ts": "20261209_01"
     },
     {
-      "fecha": "2026-12-08",
-      "nicho": "MOTIVACION_ESTOICISMO",
-      "carpeta": "05_MOTIVACION_ESTOICISMO",
-      "tema": "motivación y estoicismo",
-      "script": "La disciplina supera al talento. Siempre. Los 6 hábitos que lo demuestran.",
+      "fecha": "2026-12-09",
+      "nicho": "SALUD_FITNESS",
+      "carpeta": "08_SALUD_FITNESS",
+      "tema": "salud y fitness",
+      "script": "Tu postura al sentarte está dañando tu espalda. El ejercicio de 5 minutos que lo revierte.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261208_02"
+      "ts": "20261209_02"
     }
   ]
 }
