@@ -1,36 +1,36 @@
 {
-  "generado": "2026-12-15",
+  "generado": "2026-12-16",
   "total": 3,
   "videos": [
     {
-      "fecha": "2026-12-15",
-      "nicho": "FINANZAS_INVERSIONES",
-      "carpeta": "01_FINANZAS_INVERSIONES",
-      "tema": "finanzas e inversiones",
-      "script": "El 82% de los millonarios tienen 4 fuentes de ingresos. Tú puedes tener la tuya.",
+      "fecha": "2026-12-16",
+      "nicho": "HISTORIA_CRIMEN",
+      "carpeta": "04_HISTORIA_CRIMEN",
+      "tema": "historia oscura y crimen real",
+      "script": "La operación secreta que nadie conoce pero que cambió Canadá para siempre.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261215_00"
+      "ts": "20261216_00"
     },
     {
-      "fecha": "2026-12-15",
-      "nicho": "PSICOLOGIA_MENTE",
-      "carpeta": "02_PSICOLOGIA_MENTE",
-      "tema": "psicología y hacks mentales",
-      "script": "El efecto Dunning-Kruger explicado en 30 segundos. Y cómo usarlo a tu favor.",
+      "fecha": "2026-12-16",
+      "nicho": "MOTIVACION_ESTOICISMO",
+      "carpeta": "05_MOTIVACION_ESTOICISMO",
+      "tema": "motivación y estoicismo",
+      "script": "Marco Aurelio tenía 6 reglas para el caos. La número 5 lo cambia todo.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261215_01"
+      "ts": "20261216_01"
     },
     {
-      "fecha": "2026-12-15",
-      "nicho": "IA_TECNOLOGIA",
-      "carpeta": "03_IA_TECNOLOGIA",
-      "tema": "inteligencia artificial y tecnología",
-      "script": "Gané 300€ este mes con herramientas de IA completamente gratuitas.",
+      "fecha": "2026-12-16",
+      "nicho": "QUE_PASARIA_SI",
+      "carpeta": "06_QUE_PASARIA_SI",
+      "tema": "escenarios hipotéticos de ciencia",
+      "script": "Si no necesitaras dormir tendrías 730 horas extra al año. Pero habría un problema.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261215_02"
+      "ts": "20261216_02"
     }
   ]
 }
