@@ -1,36 +1,36 @@
 {
-  "generado": "2026-12-20",
+  "generado": "2026-12-21",
   "total": 3,
   "videos": [
     {
-      "fecha": "2026-12-20",
-      "nicho": "LUJO_LIFESTYLE",
-      "carpeta": "09_LUJO_LIFESTYLE",
-      "tema": "lujo y estilo de vida premium",
-      "script": "Cómo viven los 7 jóvenes más ricos del mundo antes de los 30 años.",
+      "fecha": "2026-12-21",
+      "nicho": "PSICOLOGIA_MENTE",
+      "carpeta": "02_PSICOLOGIA_MENTE",
+      "tema": "psicología y hacks mentales",
+      "script": "Tu cerebro decide en 50 milisegundos si alguien te cae bien. Así puedes influir.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261220_00"
+      "ts": "20261221_00"
     },
     {
-      "fecha": "2026-12-20",
-      "nicho": "EDUCACION_GLOBAL",
-      "carpeta": "10_EDUCACION_GLOBAL",
-      "tema": "educación y datos curiosos",
-      "script": "Aprende italiano en 10 días con este método. Sin apps, sin clases, sin dinero.",
+      "fecha": "2026-12-21",
+      "nicho": "IA_TECNOLOGIA",
+      "carpeta": "03_IA_TECNOLOGIA",
+      "tema": "inteligencia artificial y tecnología",
+      "script": "Gané 1000€ este mes con herramientas de IA completamente gratuitas.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261220_01"
+      "ts": "20261221_01"
     },
     {
-      "fecha": "2026-12-20",
-      "nicho": "FINANZAS_INVERSIONES",
-      "carpeta": "01_FINANZAS_INVERSIONES",
-      "tema": "finanzas e inversiones",
-      "script": "El error que comete el 67% de la gente: gastar antes de ahorrar. La regla del 10%.",
+      "fecha": "2026-12-21",
+      "nicho": "HISTORIA_CRIMEN",
+      "carpeta": "04_HISTORIA_CRIMEN",
+      "tema": "historia oscura y crimen real",
+      "script": "El crimen sin resolver durante 15 años que cambió la historia de Perú.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261220_02"
+      "ts": "20261221_02"
     }
   ]
 }
