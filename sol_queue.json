@@ -1,36 +1,36 @@
 {
-  "generado": "2026-12-28",
+  "generado": "2026-12-29",
   "total": 3,
   "videos": [
     {
-      "fecha": "2026-12-28",
-      "nicho": "IA_TECNOLOGIA",
-      "carpeta": "03_IA_TECNOLOGIA",
-      "tema": "inteligencia artificial y tecnología",
-      "script": "Gané 500€ este mes con herramientas de IA completamente gratuitas.",
+      "fecha": "2026-12-29",
+      "nicho": "QUE_PASARIA_SI",
+      "carpeta": "06_QUE_PASARIA_SI",
+      "tema": "escenarios hipotéticos de ciencia",
+      "script": "Si no necesitaras dormir tendrías 730 horas extra al año. Pero habría un problema.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261228_00"
+      "ts": "20261229_00"
     },
     {
-      "fecha": "2026-12-28",
-      "nicho": "HISTORIA_CRIMEN",
-      "carpeta": "04_HISTORIA_CRIMEN",
-      "tema": "historia oscura y crimen real",
-      "script": "La operación secreta que nadie conoce pero que cambió Japón para siempre.",
+      "fecha": "2026-12-29",
+      "nicho": "INMOBILIARIO_NEGOCIOS",
+      "carpeta": "07_INMOBILIARIO_NEGOCIOS",
+      "tema": "inmobiliario y negocios",
+      "script": "Con 300€ puedes invertir en inmobiliario sin comprar ningún piso. Así funciona.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261228_01"
+      "ts": "20261229_01"
     },
     {
-      "fecha": "2026-12-28",
-      "nicho": "MOTIVACION_ESTOICISMO",
-      "carpeta": "05_MOTIVACION_ESTOICISMO",
-      "tema": "motivación y estoicismo",
-      "script": "Marco Aurelio tenía 10 reglas para el caos. La número 4 lo cambia todo.",
+      "fecha": "2026-12-29",
+      "nicho": "SALUD_FITNESS",
+      "carpeta": "08_SALUD_FITNESS",
+      "tema": "salud y fitness",
+      "script": "Hacer esto 10 minutos al día reduce el riesgo de diabetes en un 91%.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261228_02"
+      "ts": "20261229_02"
     }
   ]
 }
