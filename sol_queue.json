@@ -1,36 +1,36 @@
 {
-  "generado": "2026-12-31",
+  "generado": "2027-01-01",
   "total": 3,
   "videos": [
     {
-      "fecha": "2026-12-31",
-      "nicho": "PSICOLOGIA_MENTE",
-      "carpeta": "02_PSICOLOGIA_MENTE",
-      "tema": "psicología y hacks mentales",
-      "script": "Cada vez que evitas una tarea tu cerebro genera 5x más ansiedad. El truco para romperlo.",
+      "fecha": "2027-01-01",
+      "nicho": "MOTIVACION_ESTOICISMO",
+      "carpeta": "05_MOTIVACION_ESTOICISMO",
+      "tema": "motivación y estoicismo",
+      "script": "El día que dejé de buscar motivación y empecé a construir sistemas, todo cambió.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261231_00"
+      "ts": "20270101_00"
     },
     {
-      "fecha": "2026-12-31",
-      "nicho": "IA_TECNOLOGIA",
-      "carpeta": "03_IA_TECNOLOGIA",
-      "tema": "inteligencia artificial y tecnología",
-      "script": "Los 10 prompts que uso cada día para que la IA trabaje mientras duermo.",
+      "fecha": "2027-01-01",
+      "nicho": "QUE_PASARIA_SI",
+      "carpeta": "06_QUE_PASARIA_SI",
+      "tema": "escenarios hipotéticos de ciencia",
+      "script": "¿Qué pasaría si la Tierra girase 4 veces más rápido? Te sorprenderá la respuesta.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261231_01"
+      "ts": "20270101_01"
     },
     {
-      "fecha": "2026-12-31",
-      "nicho": "HISTORIA_CRIMEN",
-      "carpeta": "04_HISTORIA_CRIMEN",
-      "tema": "historia oscura y crimen real",
-      "script": "La operación secreta que nadie conoce pero que cambió Japón para siempre.",
+      "fecha": "2027-01-01",
+      "nicho": "INMOBILIARIO_NEGOCIOS",
+      "carpeta": "07_INMOBILIARIO_NEGOCIOS",
+      "tema": "inmobiliario y negocios",
+      "script": "El 91% de los inversores inmobiliarios cometen este error en su primera compra.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20261231_02"
+      "ts": "20270101_02"
     }
   ]
 }
