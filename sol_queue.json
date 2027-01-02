@@ -1,36 +1,36 @@
 {
-  "generado": "2027-01-01",
+  "generado": "2027-01-02",
   "total": 3,
   "videos": [
     {
-      "fecha": "2027-01-01",
-      "nicho": "MOTIVACION_ESTOICISMO",
-      "carpeta": "05_MOTIVACION_ESTOICISMO",
-      "tema": "motivación y estoicismo",
-      "script": "El día que dejé de buscar motivación y empecé a construir sistemas, todo cambió.",
+      "fecha": "2027-01-02",
+      "nicho": "SALUD_FITNESS",
+      "carpeta": "08_SALUD_FITNESS",
+      "tema": "salud y fitness",
+      "script": "Los 10 alimentos que destruyen tu energía por la mañana. El número 4 te sorprende.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20270101_00"
+      "ts": "20270102_00"
     },
     {
-      "fecha": "2027-01-01",
-      "nicho": "QUE_PASARIA_SI",
-      "carpeta": "06_QUE_PASARIA_SI",
-      "tema": "escenarios hipotéticos de ciencia",
-      "script": "¿Qué pasaría si la Tierra girase 4 veces más rápido? Te sorprenderá la respuesta.",
+      "fecha": "2027-01-02",
+      "nicho": "LUJO_LIFESTYLE",
+      "carpeta": "09_LUJO_LIFESTYLE",
+      "tema": "lujo y estilo de vida premium",
+      "script": "Cómo viven los 6 jóvenes más ricos del mundo antes de los 35 años.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20270101_01"
+      "ts": "20270102_01"
     },
     {
-      "fecha": "2027-01-01",
-      "nicho": "INMOBILIARIO_NEGOCIOS",
-      "carpeta": "07_INMOBILIARIO_NEGOCIOS",
-      "tema": "inmobiliario y negocios",
-      "script": "El 91% de los inversores inmobiliarios cometen este error en su primera compra.",
+      "fecha": "2027-01-02",
+      "nicho": "EDUCACION_GLOBAL",
+      "carpeta": "10_EDUCACION_GLOBAL",
+      "tema": "educación y datos curiosos",
+      "script": "Por qué el sistema educativo de Singapur es el mejor del mundo según 7 estudios.",
       "motor": "plantilla",
       "estado": "pendiente",
-      "ts": "20270101_02"
+      "ts": "20270102_02"
     }
   ]
 }
